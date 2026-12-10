@@ -1,0 +1,11 @@
+{
+  "name": "everferry",
+  "version": "0.1.0",
+  "description": "Ask Claude to keep your Mac and its screen awake for a long or overnight task: no idle sleep, no screensaver, no lock screen. Uses macOS's built-in caffeinate and lets go when the time is up.",
+  "author": { "name": "Softinfer", "email": "support@softinfer.com", "url": "https://softinfer.com" },
+  "homepage": "https://softinfer.com/everferry/keep-mac-awake/",
+  "repository": "https://github.com/softinfer/everferry",
+  "license": "MIT",
+  "keywords": ["macos", "keep awake", "prevent sleep", "caffeinate", "screensaver", "lock screen", "overnight", "agent", "computer use"],
+  "icon": ".claude-plugin/icon.jpg"
+}
