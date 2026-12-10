@@ -1,0 +1,15 @@
+{
+  "name": "softinfer",
+  "description": "Softinfer's small tools for people who let AI agents run on their Mac.",
+  "owner": {
+    "name": "Softinfer",
+    "email": "support@softinfer.com"
+  },
+  "plugins": [
+    {
+      "name": "everferry",
+      "source": "./",
+      "description": "Keeps your Mac and its screen awake while your coding agent works; lets go when it's done."
+    }
+  ]
+}

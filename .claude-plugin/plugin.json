@@ -1,0 +1,9 @@
+{
+  "name": "everferry",
+  "version": "0.1.0",
+  "description": "Keeps your Mac and its screen awake while your coding agent works, so long and overnight tasks aren't cut off by sleep, the screensaver or the lock screen. Lets go the moment the agent finishes.",
+  "author": { "name": "Softinfer", "email": "support@softinfer.com", "url": "https://softinfer.com" },
+  "homepage": "https://softinfer.com/everferry/keep-mac-awake/",
+  "license": "MIT",
+  "keywords": ["macos", "keep awake", "prevent sleep", "caffeinate", "screensaver", "lock screen", "overnight", "agent", "computer use"]
+}

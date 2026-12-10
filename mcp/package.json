@@ -1,0 +1,14 @@
+{
+  "name": "everferry-awake",
+  "version": "0.1.0",
+  "description": "MCP server that keeps your Mac and its screen awake while an AI agent works (no sleep, no screensaver, no lock screen), and lets go when it's done. Built-in caffeinate, no dependencies.",
+  "type": "module",
+  "bin": { "everferry-awake": "server.mjs" },
+  "files": ["server.mjs"],
+  "engines": { "node": ">=18" },
+  "os": ["darwin"],
+  "license": "MIT",
+  "author": "Softinfer <support@softinfer.com> (https://softinfer.com)",
+  "homepage": "https://softinfer.com/everferry/keep-mac-awake/",
+  "keywords": ["mcp", "model-context-protocol", "macos", "keep-awake", "prevent-sleep", "caffeinate", "codex", "cursor", "ai-agent", "computer-use"]
+}

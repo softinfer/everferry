@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "everferry",
+  "displayName": "EverFerry: Keep Mac Awake",
+  "description": "Keeps your Mac and its screen awake while the agent works, so long and overnight tasks aren't cut off by sleep, the screensaver or the lock screen. Lets go the moment the agent stops.",
+  "version": "0.1.0",
+  "logo": ".claude-plugin/icon.png",
+  "author": {
+    "name": "Softinfer",
+    "email": "support@softinfer.com",
+    "url": "https://softinfer.com"
+  },
+  "homepage": "https://softinfer.com/everferry/keep-mac-awake/",
+  "license": "MIT",
+  "keywords": [
+    "macos",
+    "keep awake",
+    "prevent sleep",
+    "caffeinate",
+    "screensaver",
+    "lock screen",
+    "overnight",
+    "computer use"
+  ],
+  "suggestedPrompts": [
+    "Keep my Mac awake until 8am",
+    "Is my Mac being kept awake?",
+    "Let my Mac sleep again"
+  ]
+}
