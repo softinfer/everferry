@@ -7,7 +7,7 @@ It uses macOS's built-in `caffeinate`. No dependencies, no binaries, nothing sen
 ## Claude Code plugin
 
 ```
-/plugin marketplace add softinfer/everferry-awake
+/plugin marketplace add softinfer/everferry
 /plugin install everferry@softinfer
 ```
 
@@ -26,7 +26,7 @@ Settings, as environment variables:
 ## Antigravity plugin
 
 ```
-agy plugin install https://github.com/softinfer/everferry-awake
+agy plugin install https://github.com/softinfer/everferry
 ```
 
 Same behaviour: awake while the agent works, released when it stops.
