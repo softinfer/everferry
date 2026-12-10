@@ -4,7 +4,7 @@
   "displayName": "EverFerry: Keep Mac Awake",
   "description": "Keeps your Mac and its screen awake while the agent works, so long and overnight tasks aren't cut off by sleep, the screensaver or the lock screen. Lets go the moment the agent stops.",
   "version": "0.1.0",
-  "logo": ".claude-plugin/icon.png",
+  "logo": ".claude-plugin/icon.jpg",
   "author": {
     "name": "Softinfer",
     "email": "support@softinfer.com",
